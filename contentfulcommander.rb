@@ -5,20 +5,20 @@
 class Contentfulcommander < Formula
   desc "A toolbox of non-trivial Contentful interactions"
   homepage "https://github.com/foomo/contentfulcommander"
-  version "0.8.2"
+  version "0.8.3"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/foomo/contentfulcommander/releases/download/v0.8.2/contentfulcommander_0.8.2_darwin_amd64.tar.gz"
-      sha256 "eb6707c7bd011288efadec6f8e8640318283fc7ba82773a0d23d668716af771d"
+      url "https://github.com/foomo/contentfulcommander/releases/download/v0.8.3/contentfulcommander_0.8.3_darwin_amd64.tar.gz"
+      sha256 "4df321e9d6cbe128f029bed3b2a1008a64d14f1f64163a510a692f9c70f8ebef"
 
       define_method(:install) do
         bin.install "contentfulcommander"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/foomo/contentfulcommander/releases/download/v0.8.2/contentfulcommander_0.8.2_darwin_arm64.tar.gz"
-      sha256 "76fb94481e0ca7529e0c8222e098856431d26ac43228b27afcec519b4a9c8f84"
+      url "https://github.com/foomo/contentfulcommander/releases/download/v0.8.3/contentfulcommander_0.8.3_darwin_arm64.tar.gz"
+      sha256 "16a5b4b649cf318b9330eb32ea26744c8affd94c2b94d586c33ed6c9839c5b68"
 
       define_method(:install) do
         bin.install "contentfulcommander"
@@ -28,15 +28,15 @@ class Contentfulcommander < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/foomo/contentfulcommander/releases/download/v0.8.2/contentfulcommander_0.8.2_linux_amd64.tar.gz"
-      sha256 "6170c51935207624974c886cf99330c777ee916aedc6f535999e9c841341785a"
+      url "https://github.com/foomo/contentfulcommander/releases/download/v0.8.3/contentfulcommander_0.8.3_linux_amd64.tar.gz"
+      sha256 "5939d88c920c4a089ad825e11920bfdaf7834b2150410bea5601278139a61c72"
       define_method(:install) do
         bin.install "contentfulcommander"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/foomo/contentfulcommander/releases/download/v0.8.2/contentfulcommander_0.8.2_linux_arm64.tar.gz"
-      sha256 "2ddbf84584fec4874ecca118088d56a460d7217bc6ecc19c5f716508936d31c7"
+      url "https://github.com/foomo/contentfulcommander/releases/download/v0.8.3/contentfulcommander_0.8.3_linux_arm64.tar.gz"
+      sha256 "f0bf1ea485be8566d5cb0e7aacf59b7561d5194fb06d3fc0e7abb98568450175"
       define_method(:install) do
         bin.install "contentfulcommander"
       end
