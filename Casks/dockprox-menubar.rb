@@ -4,9 +4,9 @@
 cask "dockprox-menubar" do
   arch arm: "arm64", intel: "amd64"
 
-  version "0.14.0"
-  sha256 arm:   "42b62df56be2d2a50c2ae3dc9f51f56e88b21b96b5259fce3a172e48f70816dc",
-          intel: "2b6b4fa536e5422321639d797026eea8e73d734d5638d2b1f8cbf6cc7d3a2ec4"
+  version "0.15.0"
+  sha256 arm:   "72205d962fe1999463856202ee4e615358c8ed152b7c879be7c2d5c629fac104",
+          intel: "6d4d2316c1161698e9b79dee50efb666fc7fa4413b77a3d5db6f4c211f14bbb5"
 
   url "https://github.com/foomo/dockprox/releases/download/v#{version}/dockprox-menubar_#{version}_darwin_#{arch}.zip"
   name "dockprox"
