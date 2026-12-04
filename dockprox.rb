@@ -5,20 +5,20 @@
 class Dockprox < Formula
   desc "Inverse HTTP(S) proxy with SOCKS5 support"
   homepage "https://github.com/foomo/dockprox"
-  version "0.15.0"
+  version "0.16.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/foomo/dockprox/releases/download/v0.15.0/dockprox_0.15.0_darwin_amd64.tar.gz"
-      sha256 "e96a5a3f325199f8dfaf1e3c9cae9bdd67d050a710cbacad7cf342d41c9ba790"
+      url "https://github.com/foomo/dockprox/releases/download/v0.16.0/dockprox_0.16.0_darwin_amd64.tar.gz"
+      sha256 "50fb8269503cd71e32ed0aaae0ee7ac1c25effd82a2546b8242b46ebea830aee"
 
       define_method(:install) do
         bin.install "dockprox"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/foomo/dockprox/releases/download/v0.15.0/dockprox_0.15.0_darwin_arm64.tar.gz"
-      sha256 "31652ba05588108f24d96153e419847f62852607563d143bc5dbca1a07f0ad5c"
+      url "https://github.com/foomo/dockprox/releases/download/v0.16.0/dockprox_0.16.0_darwin_arm64.tar.gz"
+      sha256 "844d3d2b2584eb67ca27b2e4c53da05467f5c6ef0c9e554199d8c8d94bcd6133"
 
       define_method(:install) do
         bin.install "dockprox"
@@ -28,15 +28,15 @@ class Dockprox < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/foomo/dockprox/releases/download/v0.15.0/dockprox_0.15.0_linux_amd64.tar.gz"
-      sha256 "adf2888aaed6ce2340f0df77b15f15f608bb5a4284e6b4a8e04419afe902e428"
+      url "https://github.com/foomo/dockprox/releases/download/v0.16.0/dockprox_0.16.0_linux_amd64.tar.gz"
+      sha256 "a8ce33a77384aeefe45dfbdb68204bd00b958384e66dadced47c70e5c57658e8"
       define_method(:install) do
         bin.install "dockprox"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/foomo/dockprox/releases/download/v0.15.0/dockprox_0.15.0_linux_arm64.tar.gz"
-      sha256 "c1f0d127b0ed47b148c25c13805be7dc313650884086363e2153f802f065828f"
+      url "https://github.com/foomo/dockprox/releases/download/v0.16.0/dockprox_0.16.0_linux_arm64.tar.gz"
+      sha256 "c14b20fd2a1074691d3ee1f612cd1685864833c83a9a98125aaf6dd1147db760"
       define_method(:install) do
         bin.install "dockprox"
       end
