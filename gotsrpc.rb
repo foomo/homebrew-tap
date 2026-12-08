@@ -5,20 +5,20 @@
 class Gotsrpc < Formula
   desc "CLI utility to generate go and typescript RPC calls easily"
   homepage "https://github.com/foomo/gotsrpc"
-  version "3.3.1"
+  version "3.4.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/foomo/gotsrpc/releases/download/v3.3.1/gotsrpc_3.3.1_darwin_amd64.tar.gz"
-      sha256 "9cb8a5b5e71f4d18c665ab308cff8a433e2ec23832ed1a7f4038fe40dec40b10"
+      url "https://github.com/foomo/gotsrpc/releases/download/v3.4.0/gotsrpc_3.4.0_darwin_amd64.tar.gz"
+      sha256 "615b680f07ba7f77de7dcb4841597062f91cea367c25060597243a84ebba6e8c"
 
       define_method(:install) do
         bin.install "gotsrpc"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/foomo/gotsrpc/releases/download/v3.3.1/gotsrpc_3.3.1_darwin_arm64.tar.gz"
-      sha256 "301943bbc53e7396a0c46e99744ba637171a6be9220eb1c5a0dd5976cd26cb94"
+      url "https://github.com/foomo/gotsrpc/releases/download/v3.4.0/gotsrpc_3.4.0_darwin_arm64.tar.gz"
+      sha256 "f58766d16f67630470902d8b5a54be1d4375d1b2193bfc02fd917ae8fbc85059"
 
       define_method(:install) do
         bin.install "gotsrpc"
@@ -28,15 +28,15 @@ class Gotsrpc < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/foomo/gotsrpc/releases/download/v3.3.1/gotsrpc_3.3.1_linux_amd64.tar.gz"
-      sha256 "84cb97d6cb737d5697fb0e4d761d1154256484c530dbc25ce71714be3f902c87"
+      url "https://github.com/foomo/gotsrpc/releases/download/v3.4.0/gotsrpc_3.4.0_linux_amd64.tar.gz"
+      sha256 "d6bdda7eb708db07288ac1b4ccf41aeed973aa5c8a076224e265d88e10bdd40c"
       define_method(:install) do
         bin.install "gotsrpc"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/foomo/gotsrpc/releases/download/v3.3.1/gotsrpc_3.3.1_linux_arm64.tar.gz"
-      sha256 "3d605f451792e2525f9ea2889afed805a06e7418d383724cd9c49efda14c4f31"
+      url "https://github.com/foomo/gotsrpc/releases/download/v3.4.0/gotsrpc_3.4.0_linux_arm64.tar.gz"
+      sha256 "aa55aa7327dfc8ee1d7629ec873c6f59d1b1c02576f42b168b50a30b723cbe39"
       define_method(:install) do
         bin.install "gotsrpc"
       end
