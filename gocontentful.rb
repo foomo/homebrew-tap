@@ -5,20 +5,20 @@
 class Gocontentful < Formula
   desc "A Contentful Entry-Reference Mapper for Go"
   homepage "https://github.com/foomo/gocontentful"
-  version "1.2.7"
+  version "1.3.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/foomo/gocontentful/releases/download/v1.2.7/gocontentful_1.2.7_darwin_amd64.tar.gz"
-      sha256 "68a806de15f12041dde2ba434fa2abdb702f4df0569b223db982103d6a7fa20d"
+      url "https://github.com/foomo/gocontentful/releases/download/v1.3.0/gocontentful_1.3.0_darwin_amd64.tar.gz"
+      sha256 "12891d0348835a3b74b6ad7715104e01af942dff8c9b40def805e76ba6622790"
 
       define_method(:install) do
         bin.install "gocontentful"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/foomo/gocontentful/releases/download/v1.2.7/gocontentful_1.2.7_darwin_arm64.tar.gz"
-      sha256 "c600c61a13d53cfa46dcbc3a33e842666ebeb0480ae8050f4b782c61f85698dd"
+      url "https://github.com/foomo/gocontentful/releases/download/v1.3.0/gocontentful_1.3.0_darwin_arm64.tar.gz"
+      sha256 "611dd5e0c2979a83ca36748597229bc97ac0a1e6c13b2c4b4d6461137157fb17"
 
       define_method(:install) do
         bin.install "gocontentful"
@@ -28,15 +28,15 @@ class Gocontentful < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/foomo/gocontentful/releases/download/v1.2.7/gocontentful_1.2.7_linux_amd64.tar.gz"
-      sha256 "e83d618b98d876e625d5f9707b06ba1677c206b4984fec59cc401c7d7c8d97c3"
+      url "https://github.com/foomo/gocontentful/releases/download/v1.3.0/gocontentful_1.3.0_linux_amd64.tar.gz"
+      sha256 "7cdab921d1f580e1e13b8f3dbf018d2400ada625e284670eb13840743947f5a8"
       define_method(:install) do
         bin.install "gocontentful"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/foomo/gocontentful/releases/download/v1.2.7/gocontentful_1.2.7_linux_arm64.tar.gz"
-      sha256 "bfba2d01df40f31405be9d542410cefd5b48763b75f6e1763756ce7e5442cf8a"
+      url "https://github.com/foomo/gocontentful/releases/download/v1.3.0/gocontentful_1.3.0_linux_arm64.tar.gz"
+      sha256 "7bc8afe39cec317426ec8518d058efafbf03a3fd0e844ee12aeb3e49e5fce67c"
       define_method(:install) do
         bin.install "gocontentful"
       end
