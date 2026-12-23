@@ -5,20 +5,20 @@
 class Posh < Formula
   desc "Project Oriented SHELL"
   homepage "https://github.com/foomo/posh"
-  version "0.24.1"
+  version "0.24.2"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/foomo/posh/releases/download/v0.24.1/posh_0.24.1_darwin_amd64.tar.gz"
-      sha256 "ab4382e35fa0efc66085680040439e382aeae4e7b585184d472c981a2b6051c8"
+      url "https://github.com/foomo/posh/releases/download/v0.24.2/posh_0.24.2_darwin_amd64.tar.gz"
+      sha256 "c05f98d56003f5c70e85bdd448ecfa5949a8ce6e2afeec8f9728beb00da34de9"
 
       define_method(:install) do
         bin.install "posh"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/foomo/posh/releases/download/v0.24.1/posh_0.24.1_darwin_arm64.tar.gz"
-      sha256 "904339074e1f5ba8121bfdf160713ec736eb509d2b74772c49d45d5b6f2e591e"
+      url "https://github.com/foomo/posh/releases/download/v0.24.2/posh_0.24.2_darwin_arm64.tar.gz"
+      sha256 "1dfe233071e9d6311e1cec336191e8214bdd1eb4aff45091ed017c9c822b6be7"
 
       define_method(:install) do
         bin.install "posh"
@@ -28,15 +28,15 @@ class Posh < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/foomo/posh/releases/download/v0.24.1/posh_0.24.1_linux_amd64.tar.gz"
-      sha256 "b79e7c7518cd726fec0a4425d20e4335f5416fd33a78fc3827f703ee86c3b651"
+      url "https://github.com/foomo/posh/releases/download/v0.24.2/posh_0.24.2_linux_amd64.tar.gz"
+      sha256 "a46d234c3bac5e9c0ee7275a9a4b24aa18ec339219881682e05f8c2e332a796e"
       define_method(:install) do
         bin.install "posh"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/foomo/posh/releases/download/v0.24.1/posh_0.24.1_linux_arm64.tar.gz"
-      sha256 "a460b930143deff75b2f00674f60d924cf9a0dbacde2f1d854439bcad1aba952"
+      url "https://github.com/foomo/posh/releases/download/v0.24.2/posh_0.24.2_linux_arm64.tar.gz"
+      sha256 "9b7aaadd566bb582f0e90f018d5dacb09df63a290cf7158830bb90bb38a9358e"
       define_method(:install) do
         bin.install "posh"
       end
