@@ -5,20 +5,20 @@
 class Squadron < Formula
   desc "CLI utility manage infrastructure as code with helm"
   homepage "https://github.com/foomo/squadron"
-  version "0.18.0"
+  version "2.18.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/foomo/squadron/releases/download/v0.18.0/squadron_0.18.0_darwin_amd64.tar.gz"
-      sha256 "d0d778dae197e5ab6bbc3319933588343c4c1bf038bcc55ff16736b27ecd8520"
+      url "https://github.com/foomo/squadron/releases/download/v2.18.0/squadron_2.18.0_darwin_amd64.tar.gz"
+      sha256 "a8ea0796815510f5d7cf147deb8d5e74dc60e2c92bfe1a55387e9258974af94b"
 
       define_method(:install) do
         bin.install "squadron"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/foomo/squadron/releases/download/v0.18.0/squadron_0.18.0_darwin_arm64.tar.gz"
-      sha256 "2e8a024f475c39437d5f627d5a2467745528f8c50b53b10c6fde72ddf081b3ca"
+      url "https://github.com/foomo/squadron/releases/download/v2.18.0/squadron_2.18.0_darwin_arm64.tar.gz"
+      sha256 "82f2b24772cece06085345d384fed2ebd6f41e23afd6826987befd9acd06bc70"
 
       define_method(:install) do
         bin.install "squadron"
@@ -28,15 +28,15 @@ class Squadron < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/foomo/squadron/releases/download/v0.18.0/squadron_0.18.0_linux_amd64.tar.gz"
-      sha256 "67e7b30d035142d5f4ffa45697f53fecc78bdb9ac79e129021841d4ed0def213"
+      url "https://github.com/foomo/squadron/releases/download/v2.18.0/squadron_2.18.0_linux_amd64.tar.gz"
+      sha256 "61115e9967ccf0f96be1f72bdfccb00319bdb3530f002c7dd6485a03f4ae69ea"
       define_method(:install) do
         bin.install "squadron"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/foomo/squadron/releases/download/v0.18.0/squadron_0.18.0_linux_arm64.tar.gz"
-      sha256 "66876fd6f3dcee162230b2ebfeb587958709ea17734b8b71ec54afb6ed84cd15"
+      url "https://github.com/foomo/squadron/releases/download/v2.18.0/squadron_2.18.0_linux_arm64.tar.gz"
+      sha256 "59f796df249980f7fe682436b248b0503d59edb2beec5942b95fb3e2818ae261"
       define_method(:install) do
         bin.install "squadron"
       end
